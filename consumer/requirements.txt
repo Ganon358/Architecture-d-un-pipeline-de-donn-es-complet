@@ -1,0 +1,4 @@
+kafka-python==2.0.2
+psycopg2-binary==2.9.9
+python-dateutil==2.9.0.post0
+prometheus-client==0.21.0

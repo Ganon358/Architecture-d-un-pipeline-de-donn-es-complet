@@ -1,0 +1,11 @@
+groups:
+  - name: velib-alerts
+    rules:
+      - alert: NoDataProcessed
+        expr: time() - velib_last_success_timestamp > 120
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Plus de données traitées"
+          description: "Le consumer n'a pas traité de message depuis plus de 2 minutes."
